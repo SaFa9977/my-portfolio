@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Safa Amir – Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <strong>SA</strong>
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="hamburger">
+    <span></span><span></span><span></span>
+  </label>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h1>Hi, I’m Safa Amir</h1>
+  <p>Web Designer & Educator</p>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <img src="mypic/mypic.png" alt="Safa Amir" class="profile-img">
+  <p>Karachi based web designer with 2 years of school teaching experience. I craft clean, userfriendly sites and graphics while mentoring young minds.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML5</span>
+    <span>CSS3</span>
+    <span>MS Office</span>
+    <span>Graphic Design</span>
+    <span>Classroom Teaching</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>School Portal</h3>
+      <p>Responsive front-end for attendance & notices.</p>
+    </div>
+    <div class="card">
+      <h3>Event Branding</h3>
+      <p>Posters & social-media creatives for school fest.</p>
+    </div>
+    <div class="card">
+      <h3>Blog Template</h3>
+      <p>Minimal dark/light blog layout with CSS variables.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  
+
+  <p>Email: <a href="mailto:safaamir2434@gmail.com">safaamir2434@gmail.com</a></p>  
+  <form action="#" onsubmit="alert('Message sent (demo)');return false">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>© 2024 Safa Amir. Built with pure HTML & CSS.</footer>
+
+</body>
+</html>
